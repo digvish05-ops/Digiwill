@@ -6,7 +6,6 @@ const nomineeSchema = new mongoose.Schema(
       type: mongoose.Schema.Types.ObjectId,
       ref: "User",
       required: true,
-      index: true,
     },
     name: {
       type: String,
@@ -30,5 +29,7 @@ const nomineeSchema = new mongoose.Schema(
   },
   { timestamps: true }
 );
+
+nomineeSchema.index({ owner: 1, createdAt: -1 });
 
 module.exports = mongoose.model("Nominee", nomineeSchema);
