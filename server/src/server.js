@@ -1,3 +1,4 @@
+//after starting server this is the first where env file loads and port listenng
 require("dotenv").config();
 
 const app = require("./app");
