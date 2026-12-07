@@ -1,3 +1,4 @@
+//this is for mapping URLs with functions 
 const express = require("express");
 const router = express.Router();
 
