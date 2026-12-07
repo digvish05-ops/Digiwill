@@ -1,3 +1,4 @@
+//which runs before the controller for just login cokkie check and error handling
 const jwt = require("jsonwebtoken");
 const User = require("../models/User");
 
