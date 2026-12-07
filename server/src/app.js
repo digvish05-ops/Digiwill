@@ -1,4 +1,5 @@
-﻿const express = require("express");
+//an express app adds middleware and attaches routes
+const express = require("express");
 const cors = require("cors");
 const helmet = require("helmet");
 const cookieParser = require("cookie-parser");
